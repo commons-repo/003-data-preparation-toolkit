@@ -10,7 +10,7 @@ In measurement and signal analytics, we repeatedly prepare measured datasets (nu
 
 This tool aims to centralize that work: a shared, continuously improving set of utilities to wrangle measured numeric datasets under one roof—reducing duplication, speeding up iteration, and enabling consistent, reproducible workflows. “Signal” here is inclusive shorthand for any measured numeric dataset from sensors or instruments (series or grids alike)—force, torque, acceleration, AE, surface profiles/height maps, and similar.
 
-**Goal**: Ensure generalizable handling of diverse raw signal formats (varying by experiment, sensor, motive) under a unified, extensible toolkit.
+**Goal: Ensure generalizable handling of diverse raw signal formats (varying by experiment, sensor, motive) under a unified, extensible toolkit.**
 
 ---
 
