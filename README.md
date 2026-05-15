@@ -10,7 +10,7 @@ In measurement and signal analytics, we repeatedly prepare measured datasets (nu
 
 This tool aims to centralize that work: a shared, continuously improving set of utilities to wrangle measured numeric datasets under one roof—reducing duplication, speeding up iteration, and enabling consistent, reproducible workflows. “Signal” here is inclusive shorthand for any measured numeric dataset from sensors or instruments (series or grids alike)—force, torque, acceleration, AE, surface profiles/height maps, and similar.
 
-Goal: Ensure generalizable handling of diverse raw signal formats (varying by experiment, sensor, motive) under a unified, extensible toolkit.
+**Goal**: Ensure generalizable handling of diverse raw signal formats (varying by experiment, sensor, motive) under a unified, extensible toolkit.
 
 ---
 
@@ -64,7 +64,11 @@ When the Python installer window opens, you **must** check the following boxes b
 2. Check **"Add python.exe to PATH"**
 
 ### Step 2: Download the Toolkit
-Download this repository as a ZIP file from GitHub and extract it to a convenient location on your computer (e.g., your Desktop or Documents folder).
+Click the direct download link below to get the project files immediately:
+
+📥 **[Download Toolkit (ZIP)](https://github.com/commons-repo/003-data-preparation-toolkit/archive/refs/heads/main.zip)**
+
+Once downloaded, **Extract the ZIP file contents to a convenient location on your computer**.
 
 ### Step 3: Run the Setup Script
 Open the extracted folder, locate the file named `setup.bat`, and double-click it. 
@@ -90,9 +94,9 @@ Locate the `run_launcher.bat` file in the same folder and double-click it. This 
 
 To test the toolkit and verify its functionality, you can download the official benchmarking datasets used in our research:
 
-📥 **[Download Official Sample Datasets](https://commons-repo.github.io/003-sample-data/)**
+📥 **[Access Sample Data Portal](https://commons-repo.github.io/003-sample-data/)**
 
-The repository provides raw signal data across several manufacturing experiments:
+The portal provides sample data across several manufacturing experiments:
 1. **Micro-Drilling Experiments** 
 2. **End Milling Experiments**
 3. **Turning Experiments** 
