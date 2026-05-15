@@ -1,0 +1,24 @@
+# Virtual Environments
+myenv/
+env/
+venv/
+
+# Python Cache & Compiled Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment Variables & Secrets (CRITICAL)
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# IDE / Editor Folders (Keeps repo clean for other developers)
+.vscode/
+.idea/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
